@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "iHelp OLT Info",
+  "version": "1.0.0",
+  "description": "Shows the customer's ONU Info in Short (from the OLT app) on the iHelp agent page.",
+  "background": { "service_worker": "background.js" },
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://callcenter.example.com/*"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
