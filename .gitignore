@@ -1,0 +1,13 @@
+config.json
+extension/config.js
+settings.json
+olts.json
+*.log
+*.txt
+!requirements.txt
+*.xlsx
+*.csv
+__pycache__/
+build/
+dist/
+*.exe

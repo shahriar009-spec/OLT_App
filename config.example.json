@@ -1,0 +1,54 @@
+{
+  "default_user": "admin",
+  "pon_reboot_default_password": "",
+  "hotkeys": {},
+  "erp_base_url": "https://erp.example.com",
+  "erp_login_path": "/login",
+  "erp_details_path": "/customer-details",
+  "erp_search_path": "/search",
+  "erp_token_path": "/tokens/",
+  "epon_group": "EPON OLT",
+  "epon_olts": [
+    [
+      "Demo EPON OLT",
+      "192.0.2.1",
+      23
+    ]
+  ],
+  "vsol_urls": [
+    [
+      "Demo V-SOL",
+      "https://192.0.2.10/action/login.html"
+    ]
+  ],
+  "seed_info": {
+    "Demo BDCOM OLT": [
+      "192.0.2.20",
+      23,
+      "TELNET"
+    ]
+  },
+  "seed_olts": [
+    [
+      "Demo Group",
+      [
+        "Demo BDCOM OLT"
+      ]
+    ]
+  ],
+  "ip_fixes": [],
+  "name_fixes": {},
+  "vlan_area_base": [
+    [
+      "demo",
+      1000
+    ]
+  ],
+  "mikrotik_routers": [
+    [
+      "ROUTER-1",
+      "192.0.2.30",
+      22
+    ]
+  ]
+}
