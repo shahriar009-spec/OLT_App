@@ -13,7 +13,7 @@ A Python desktop tool for ISP support engineers to find and diagnose customer ON
 ## Setup
 1. `pip install -r requirements.txt` (Python 3.10+)
 2. Copy `config.example.json` to `config.json` and enter your own OLTs
-3. `python olt_app_m.py`
+3. `python olt_app.py`
 
 For the extension, copy `extension/config.example.js` to `extension/config.js`, set your site in `manifest.json`,
 then load the folder as an unpacked extension.
